@@ -13,3 +13,5 @@ A few goal we should set.
 * Try to unit-test our convolution implementations, at least those that we know should be exact. (time-domain and FFT implementation) As well as any filter.
 * Split parameter management from DSP coefficients.
 
+## Compiling
+The juce library is added as a sub module but you'll still need the Projucer in order to create a VS / XCode target. (Or whatever you want). I strongly vote for excluding the builds from the repository in order to keep things clean. That however means that you'll need to create "exporters" yourself on a local machine. More detailed instructions might follow.
